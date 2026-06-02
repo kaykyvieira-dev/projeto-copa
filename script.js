@@ -1,22 +1,18 @@
-/**
- * Mini-fábrica 1: Calcula o percentual de conclusão do álbum.
- */
+// Mini-fábrica 1: Calcula o percentual de conclusão do álbum
 function calcularPorcentagem(total, coladas) {
     if (total === 0) return 0; 
     let porcentagem = (coladas / total) * 100;
     return Number(porcentagem.toFixed(1)); 
 }
 
-/**
- * Mini-fábrica 2: Calcula quantas figurinhas faltam.
- */
+
+ // Mini-fábrica 2: Calcula quantas figurinhas faltam.
 function calcularFaltantes(total, coladas) {
     return total - coladas;
 }
 
-/**
- * Mini-fábrica 3 (Caixa Preta): Avalia o progresso e retorna a frase ideal.
- */
+
+ // Mini-fábrica 3 (Caixa Preta): Avalia o progresso e retorna a frase ideal.
 function gerarStatusMensagem(porcentagem) {
     if (porcentagem < 50) {
         return "⚽ O álbum está no início, bora trocar!";
@@ -31,9 +27,9 @@ function calcularCustoEstimado(faltantes) {
     return faltantes * 1.00;
 }
 
-/**
- * Função Principal: Disparada pelo clique do botão.
- * Lê a tela, gerencia o fluxo de dados e atualiza o painel.
+/*
+  Função Principal: Disparada pelo clique do botão.
+  Lê a tela, gerencia o fluxo de dados e atualiza o painel.
  */
 function atualizarPainel() {
     // Captura de dados e conversão obrigatória usando Number()
